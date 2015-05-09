@@ -1,1 +1,2 @@
-https://github.com/BioAssayOntology/BAO/wiki/
+BAO wiki
+

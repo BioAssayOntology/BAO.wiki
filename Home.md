@@ -1,1 +1,1 @@
-Welcome to the BAO wiki!
+[Welcome to the BAO wiki!](/)

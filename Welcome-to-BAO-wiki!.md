@@ -1,4 +1,4 @@
-##### This Wiki is intended to be a forum for collaborators on the BAO project. 
+##### This Wiki is intended to be a forum for collaborators and developers on the BAO project. 
 
 ##### It is designed specifically for the following purposes:
  

@@ -2,4 +2,4 @@ The BioAssay Ontology (BAO) has been developed to formally describe biological s
 
 [BAO Developers wiki!](Welcome-to-BAO-wiki!)
 
-[https://github.com/BioAssayOntology/BAO/wiki/Release-Notes-for-BAO-version-2.2.2](Release Notes for BAO version 2.2.2)
+[Release Notes for BAO version 2.2.2](https://github.com/BioAssayOntology/BAO/wiki/Release-Notes-for-BAO-version-2.2.2)

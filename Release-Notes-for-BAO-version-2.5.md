@@ -1,0 +1,1 @@
+[BAO release 2.5](https://github.com/BioAssayOntology/BAO/releases/tag/2.5)

@@ -1,0 +1,1 @@
+# Instruction to generate [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete_merged.owl)

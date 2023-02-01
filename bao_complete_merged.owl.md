@@ -5,4 +5,5 @@
 2. File Open from URL:  http://www.bioassayontology.org/bao
 3. Under the menu, select Refactor > Merge Ontologies
 4. Create ontology wizard, select all ontologies to merge
+
 [?]

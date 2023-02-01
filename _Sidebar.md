@@ -17,3 +17,7 @@
 > ### [BAO v2.1](https://github.com/BioAssayOntology/BAO/releases/tag/v2.1)
 > ### [BAO v2.0](https://github.com/BioAssayOntology/BAO/releases/tag/2.0)
 > ### [BAO v1.6.2](https://github.com/BioAssayOntology/BAO/releases/tag/1.6.2)
+
+# BAO Maintenance
+## [Versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning)
+## [Ontology Files](https://github.com/BioAssayOntology/BAO/wiki/BioAssay-Ontology-Files)

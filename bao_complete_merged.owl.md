@@ -1,4 +1,4 @@
-# Instruction to generate [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete_merged.owl)
+# Generate [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete_merged.owl)
 
 ## [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete_merged.owl) 
 1. Open Protege

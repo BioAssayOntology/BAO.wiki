@@ -8,8 +8,8 @@
 5. Enter Ontology header
     <owl:Ontology rdf:about="http://www.bioassayontology.org/bao/bao_complete_merged.owl">
         <owl:versionIRI rdf:resource="http://www.bioassayontology.org/bao/bao_complete_merged.owl/version.minor.minor"/>
-6. Enter location
-7. Format:  OWL/XML Syntax
+6. Enter location to save the local file
+7. Choose format:  RDF/XML Syntax (use extension *.owl)
 
 (super fast)
 

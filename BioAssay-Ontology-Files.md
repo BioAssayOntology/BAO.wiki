@@ -13,9 +13,45 @@ All modules are merged into one big owl file.  Click (here)[https://github.com/B
 
 ## bao_core
 ## BAO_DOID_import
-
-### bao_vocabulary_assay.owl
+## BAO_EFO_import
+## bao_external
+## BAO_GO_import
+## bao_metadata
+## bao_module_biology
+## bao_module_properties
+## bao_module_vocabularies
+## BAO_NCBITaxon_import
+## BAO_NCIT_import
+## BAO_PATO_import
+## BAO_UBERON_import
+## BAO_UO_import
+## bao_vocabulary_assay.owl
 * bao_vocabulary_assay.owl generated using OntoJog
+
+## bao_vocabulary_assaykit.owl
+
+## bao_vocabulary_biology
+## bao_vocabulary_computational
+## bao_vocabulary_detection
+## bao_vocabulary_format
+## bao_vocabulary_function
+## bao_vocabulary_instrument
+## bao_vocabulary_materialentity
+## bao_vocabulary_method
+## bao_vocabulary_organization
+## bao_vocabulary_people
+## bao_vocabulary_phenotype
+## bao_vocabulary_properties
+## bao_vocabulary_quality
+## bao_vocabulary_result
+## bao_vocabulary_ro
+## bao_vocabulary_role
+## bao_vocabulary_screenedentity
+## bao_vocabulary_software
+## bao_vocabulary_unit
+
+
+
 
 ### bao_vocabulary_method.owl
 * bao_vocabulary_method.owl generated using OntoJog

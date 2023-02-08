@@ -5,7 +5,11 @@ All modules are merged into one big owl file.  Click (here)[https://github.com/B
 
 ***
 # All Files
-
+```mermaid
+graph TD;
+    bao_complete.owl-->bao_core.owl;
+    bao_complete.owl-->bao_external.owl;
+```
 ## external/[BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
 size 2.4MB, last modify 12/16/2020
 - [x] template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)

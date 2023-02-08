@@ -9,6 +9,11 @@ All modules are merged into one big owl file.  Click (here)[https://github.com/B
 graph TD;
     bao_complete.owl-->bao_core.owl;
     bao_complete.owl-->bao_external.owl;
+    bao_core.owl-->bao_module_vocabularies.owl;
+    bao_module_vocabularies.owl-->bao_module_biology.owl;
+    bao_module_vocabularies.owl-->bao_module_properties.owl;
+    bao_module_vocabularies.owl-->bao_module_vocabularies.owl;
+    bao_module_vocabularies.owl-->bao_vocabulary_assay.owl;
 ```
 ## external/[BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
 size 2.4MB, last modify 12/16/2020

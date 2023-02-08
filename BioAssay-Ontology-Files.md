@@ -1,7 +1,7 @@
 # BioAssay Ontology Files
 
 ## [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/wiki/bao_complete_merged.owl) 
-All modules are merged into one big owl file.  Click (here)[https://github.com/BioAssayOntology/BAO/wiki/bao_complete_merged.owl] for step by step instructions.
+All modules are merged into one big owl file.  Click [here](https://github.com/BioAssayOntology/BAO/wiki/bao_complete_merged.owl) for step by step instructions.
 
 ***
 # Upper Files
@@ -12,6 +12,7 @@ graph TD;
     bao_core.owl-->bao_module_vocabularies.owl;
     bao_module_vocabularies.owl-->bao_module_*.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_*.owl;
+    bao_external.owl-->BAO_*_import.owl;
 ```
 bao_module_vocabularies.owl
 | bao_module_*.owl | bao_vocabulary_*.owl |
@@ -34,9 +35,14 @@ bao_module_vocabularies.owl
 | | bao_vocabulary_software.owl |
 | | bao_vocabulary_unit.owl |
 
-## external/[BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
+bao_external.owl
+| BAO_*_import.owl| 
+|---|
+| [BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
 size 2.4MB, last modify 12/16/2020
-- [x] template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)
+- [x] template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)|
+
+
 
 ## BAO_CLO_import
 size 148.2KB, last modify 12/16/2020

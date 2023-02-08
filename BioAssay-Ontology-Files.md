@@ -12,14 +12,17 @@ size 2.4MB, last modify 12/16/2020
 
 ## BAO_CLO_import
 size 148.2KB, last modify 12/16/2020
+From OntoJog the output is uploaded into OntoFox to convert into owl.
 - [x] template:  [external_CLO.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CLO.owl)
 
 ## [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) and all the files.
 * bao_complete.owl generated using OntoJog
 * header is in the template, but the date must be edited manually
-- [x] template:  [bao_complete.owl]((https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
+- [x] template:  [bao_complete.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
 
 ## bao_core
+
+- [x] template:  [(https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_core.owl)
 ## BAO_DOID_import
 ## BAO_EFO_import
 ## bao_external

@@ -13,28 +13,26 @@ graph TD;
     bao_module_vocabularies.owl-->bao_module_*.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_*.owl;
 ```
-bao_module_vocabularies.owl:
+bao_module_vocabularies.owl
 | bao_module_*.owl | bao_vocabulary_*.owl |
 |---|---|
 | bao_module_biology.owl | bao_vocabulary_assay.owl |
-| bao_module_properties.owl |
-| bao_module_vocabularies.owl |
-* bao_vocabulary_assaykit.owl
-* bao_vocabulary_computational.owl
-* bao_vocabulary_detection.owl
-* bao_vocabulary_format.owl
-* bao_vocabulary_instrument.owl
-* bao_vocabulary_materialentity.owl
-* bao_vocabulary_method.owl
-* bao_vocabulary_organization.owl
-* bao_vocabulary_people.owl
-* bao_vocabulary_phenotype.owl
-* bao/bao_vocabulary_quality.owl
-* bao_vocabulary_result.owl
-* bao_vocabulary_role.owl
-* bao_vocabulary_screenedentity.owl
-* bao_vocabulary_software.owl
-* bao_vocabulary_unit.owl|
+| bao_module_properties.owl | bao_vocabulary_assaykit.owl |
+| bao_module_vocabularies.owl | bao_vocabulary_computational.owl |
+| | bao_vocabulary_detection.owl |
+| | bao_vocabulary_format.owl |
+| | bao_vocabulary_instrument.owl |
+| | bao_vocabulary_materialentity.owl |
+| | bao_vocabulary_method.owl |
+| | bao_vocabulary_organization.owl |
+| | bao_vocabulary_people.owl |
+| | bao_vocabulary_phenotype.owl |
+| | bao/bao_vocabulary_quality.owl |
+| | bao_vocabulary_result.owl |
+| | bao_vocabulary_role.owl |
+| | bao_vocabulary_screenedentity.owl |
+| | bao_vocabulary_software.owl |
+| | bao_vocabulary_unit.owl |
 
 ## external/[BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
 size 2.4MB, last modify 12/16/2020

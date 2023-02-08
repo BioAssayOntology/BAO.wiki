@@ -8,15 +8,16 @@ All modules are merged into one big owl file.  Click (here)[https://github.com/B
 
 ## external/[BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl)
 size 2.4MB, last modify 12/16/2020
-- [x] template:  external_CHEBI.owl
+- [x] template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)
 
 ## BAO_CLO_import
 size 148.2KB, last modify 12/16/2020
-- [x] template:  external_CLO.owl
+- [x] template:  [external_CLO.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CLO.owl)
 
 ## [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) and all the files.
 * bao_complete.owl generated using OntoJog
-* header must be edited manually
+* header is in the template, but the date must be edited manually
+- [x] template:  [bao_complete.owl]((https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
 
 ## bao_core
 ## BAO_DOID_import

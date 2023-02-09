@@ -34,7 +34,7 @@ graph TD;
 ## bao_module_vocabularies.owl
 | bao_module_*.owl | comment | bao_vocabulary_*.owl | comment |
 |---|---|---|---|
-| bao_module_biology.owl | | bao_vocabulary_assay.owl | |
+| bao_module_biology.owl | assay biology component | bao_vocabulary_assay.owl | |
 | bao_module_properties.owl | | bao_vocabulary_assaykit.owl | |
 | bao_module_vocabularies.owl | | bao_vocabulary_computational.owl | |
 | | | bao_vocabulary_detection.owl | |

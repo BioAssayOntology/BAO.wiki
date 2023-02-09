@@ -11,6 +11,8 @@ graph TD;
     bao_complete.owl-->bao_external.owl;
     bao_core.owl-->bao_module_vocabularies.owl;
     bao_module_vocabularies.owl-->bao_module_*.owl;
+    bao_module_vocabularies.owl-->bao_vocabulary_properties.owl;
+    bao_vocabulary_properties.owl-->bao_metadata.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_*.owl;
     bao_external.owl-->BAO_*_import.owl;
 ```
@@ -18,6 +20,11 @@ graph TD;
 * bao_complete.owl generated using OntoJog
 * header is in the template, but the date must be edited manually
 - [x] template:  [bao_complete.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
+
+
+## bao_core
+- [x] template:  [(https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_core.owl)
+
 
 ## bao_module_vocabularies.owl
 | bao_module_*.owl | comment | bao_vocabulary_*.owl | comment |
@@ -62,10 +69,6 @@ graph TD;
 ## bao_vocabulary_screenedentity
 ## bao_vocabulary_software
 ## bao_vocabulary_unit
-
-
-
-
 ### bao_vocabulary_method.owl
 * bao_vocabulary_method.owl generated using OntoJog
 
@@ -84,9 +87,6 @@ graph TD;
 ## BAO_UBERON_import
 ## BAO_UO_import
 
-
-## bao_core
-- [x] template:  [(https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_core.owl)
 
 
 ## bao_metadata

@@ -15,12 +15,12 @@ graph TD;
     bao_module_vocabularies.owl-->bao_vocabulary_function.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_phenotype.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_*.owl;
-    bao_module_biology.owl-->bao_vocabulary_biology.owl;
-    bao_module_biology.owl-->bao_vocabulary_function.owl;
-    bao_module_biology.owl-->bao_vocabulary_phenotype.owl;
     bao_module_vocabularies.owl-->bao_module_*.owl;
     bao_module_vocabularies.owl-->bao_vocabulary_properties.owl;
     bao_vocabulary_properties.owl-->bao_metadata.owl;
+    bao_module_biology.owl-->bao_vocabulary_biology.owl;
+    bao_module_biology.owl-->bao_vocabulary_function.owl;
+    bao_module_biology.owl-->bao_vocabulary_phenotype.owl;
     bao_external.owl-->BAO_*_import.owl;
 ```
 ## [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl)

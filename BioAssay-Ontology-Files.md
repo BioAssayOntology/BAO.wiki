@@ -22,18 +22,18 @@ bao_module_vocabularies.owl
 | bao_module_vocabularies.owl | | bao_vocabulary_computational.owl | |
 | | | bao_vocabulary_detection.owl | |
 | | | bao_vocabulary_format.owl | |
-| | bao_vocabulary_instrument.owl |
-| | bao_vocabulary_materialentity.owl |
-| | bao_vocabulary_method.owl |
-| | bao_vocabulary_organization.owl |
-| | bao_vocabulary_people.owl |
-| | bao_vocabulary_phenotype.owl |
-| | bao/bao_vocabulary_quality.owl |
-| | bao_vocabulary_result.owl |
-| | bao_vocabulary_role.owl |
-| | bao_vocabulary_screenedentity.owl |
-| | bao_vocabulary_software.owl |
-| | bao_vocabulary_unit.owl |
+| | | bao_vocabulary_instrument.owl | |
+| | | bao_vocabulary_materialentity.owl | |
+| | | bao_vocabulary_method.owl | |
+| | | bao_vocabulary_organization.owl | |
+| | | bao_vocabulary_people.owl | |
+| | | bao_vocabulary_phenotype.owl | |
+| | | bao/bao_vocabulary_quality.owl | |
+| | | bao_vocabulary_result.owl | |
+| | | bao_vocabulary_role.owl | |
+| | | bao_vocabulary_screenedentity.owl | |
+| | | bao_vocabulary_software.owl | |
+| | | bao_vocabulary_unit.owl | |
 
 bao_external.owl
 | BAO_*_import.owl| |

@@ -14,7 +14,12 @@ graph TD;
     bao_module_vocabularies.owl-->bao_vocabulary_*.owl;
     bao_external.owl-->BAO_*_import.owl;
 ```
-bao_module_vocabularies.owl
+## [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) and all the files.
+* bao_complete.owl generated using OntoJog
+* header is in the template, but the date must be edited manually
+- [x] template:  [bao_complete.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
+
+## bao_module_vocabularies.owl
 | bao_module_*.owl | comment | bao_vocabulary_*.owl | comment |
 |---|---|---|---|
 | bao_module_biology.owl | | bao_vocabulary_assay.owl | |
@@ -35,41 +40,9 @@ bao_module_vocabularies.owl
 | | | bao_vocabulary_software.owl | |
 | | | bao_vocabulary_unit.owl | |
 
-bao_external.owl
-| BAO_*_import.owl| |
-|---| --- |
-| [BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl) | size 2.4MB, last modify 12/16/2020, template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)|
-| BAO_CLO_import |
-size 148.2KB, last modify 12/16/2020
-From OntoJog the output is uploaded into OntoFox to convert into owl.
-- [x] template:  [external_CLO.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CLO.owl)|
-
-## [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) and all the files.
-* bao_complete.owl generated using OntoJog
-* header is in the template, but the date must be edited manually
-- [x] template:  [bao_complete.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_complete.owl)
-
-## bao_core
-
-- [x] template:  [(https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_core.owl)
-## BAO_DOID_import
-## BAO_EFO_import
-## bao_external
-## BAO_GO_import
-## bao_metadata
-## bao_module_biology
-## bao_module_properties
-## bao_module_vocabularies
-## BAO_NCBITaxon_import
-## BAO_NCIT_import
-## BAO_PATO_import
-## BAO_UBERON_import
-## BAO_UO_import
 ## bao_vocabulary_assay.owl
 * bao_vocabulary_assay.owl generated using OntoJog
-
 ## bao_vocabulary_assaykit.owl
-
 ## bao_vocabulary_biology
 ## bao_vocabulary_computational
 ## bao_vocabulary_detection
@@ -95,3 +68,25 @@ From OntoJog the output is uploaded into OntoFox to convert into owl.
 
 ### bao_vocabulary_method.owl
 * bao_vocabulary_method.owl generated using OntoJog
+
+
+## bao_external.owl
+| BAO_*_import.owl| |
+|---| --- |
+| [BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl) | size 2.4MB, last modify 12/16/2020, template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)|
+| BAO_CLO_import | size 148.2KB, last modify 12/16/2020 From OntoJog the output is uploaded into OntoFox to convert into owl. template:  [external_CLO.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CLO.owl)|
+## BAO_DOID_import
+## BAO_EFO_import
+## BAO_GO_import
+## BAO_NCBITaxon_import
+## BAO_NCIT_import
+## BAO_PATO_import
+## BAO_UBERON_import
+## BAO_UO_import
+
+
+## bao_core
+- [x] template:  [(https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/bao_core.owl)
+
+
+## bao_metadata

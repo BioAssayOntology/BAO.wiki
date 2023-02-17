@@ -1,5 +1,5 @@
 # [Welcome BioAssay Ontology wiki](https://github.com/BioAssayOntology/BAO/wiki/Welcome-to-BAO-wiki!)
-# Find BAO
+
 ## [Uses of BAO](https://github.com/BioAssayOntology/BAO/wiki/Where-is-BAO%3F)
 # BAO Maintenance
 ## [Versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning)

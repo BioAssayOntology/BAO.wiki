@@ -1,4 +1,10 @@
 # [Welcome BioAssay Ontology wiki](https://github.com/BioAssayOntology/BAO/wiki/Welcome-to-BAO-wiki!)
+# Find BAO
+## [Uses of BAO](https://github.com/BioAssayOntology/BAO/wiki/Where-is-BAO%3F)
+# BAO Maintenance
+## [Versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning)
+## [Ontology Files](https://github.com/BioAssayOntology/BAO/wiki/BioAssay-Ontology-Files)
+# BAO Releases
 ## BAO Release notes per version
 > ### [BAO v2.7.4](https://github.com/BioAssayOntology/BAO/releases/tag/v2.7.4)
 > ### [BAO v2.7.3](https://github.com/BioAssayOntology/BAO/releases/tag/v2.7.3)
@@ -18,6 +24,3 @@
 > ### [BAO v2.0](https://github.com/BioAssayOntology/BAO/releases/tag/2.0)
 > ### [BAO v1.6.2](https://github.com/BioAssayOntology/BAO/releases/tag/1.6.2)
 
-# BAO Maintenance
-## [Versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning)
-## [Ontology Files](https://github.com/BioAssayOntology/BAO/wiki/BioAssay-Ontology-Files)

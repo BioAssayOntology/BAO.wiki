@@ -1,0 +1,1 @@
+https://github.com/cdd/bioassay-template

@@ -4,7 +4,7 @@ graph TD;
     Content_file-->BAO_DB;
     BAO_DB-->OntoJog_outputBAOowlfiles;
     BAO_DB-->OntoJog_outputBAOexternaltxtfiles;
-    OntoJog_outputBAOexternaltxtfiles-->Loadowlfiles;    
+    OntoJog_outputBAOowlfiles-->Loadowlfiles;    
     OntoJog_outputBAOexternaltxtfiles-->OntoFox_outputBAOowlfiles;
     OntoFox_outputBAOowlfiles-->Loadowlfiles;
     Loadowlfiles-->Productionserver;

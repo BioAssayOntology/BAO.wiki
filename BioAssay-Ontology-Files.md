@@ -14,8 +14,8 @@ graph TD;
     OntoFox-->|Ontology depency| BAO_external_owlfiles;
     BAO_external_owlfiles-->Loadowlfiles;   
     Loadowlfiles --> D{QA/QC}
-    D-->A
-    D-->Productionserver;
+    D-->|Fail| A
+    D-->|Pass| Productionserver;
     Productionserver-->Protege;
     Productionserver-->BioPortal;
 ```

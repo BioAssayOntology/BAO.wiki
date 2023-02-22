@@ -1,15 +1,15 @@
 # BAO Maintenance High Level Diagram:
 ```mermaid
 graph TD;
-    A[Hard] -->|Text| B(Round)
-    Content_file-->BAO_DB;
+    A[Content_file]-->|Load| B(BAO_DB);
     BAO_DB-->OntoJog;
     OntoJog-->OntoJog_outputBAOowlfiles;
     OntoJog-->OntoJog_outputBAOexternaltxtfiles;
     OntoJog_outputBAOowlfiles-->Loadowlfiles;    
     OntoJog_outputBAOexternaltxtfiles-->OntoFox_outputBAOowlfiles;
     OntoFox_outputBAOowlfiles-->Loadowlfiles;
-    Loadowlfiles-->Productionserver;
+    Loadowlfiles --> QA/QC{Decision}
+    QA/QC-->Productionserver;
     Productionserver-->Protege;
     Productionserver-->BioPortal;
 ```

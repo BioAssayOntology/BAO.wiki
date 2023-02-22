@@ -1,13 +1,13 @@
 # BAO Maintenance High Level Diagram:
 ```mermaid
 graph TD;
-    Content file-->BAO DB;
-    BAO DB-->OntoJog output BAO owl files;
-    BAO DB-->OntoJog output BAO external txt files;    
-    BAO external files-->OntoFox output BAO owl files;
-    Load owl files-->Production server;
-    Production server-->Protege;
-    Production server-->BioPortal;
+    Contentfile-->BAODB;
+    BAODB-->OntoJogoutputBAOowlfiles;
+    BAODB-->OntoJogoutputBAOexternaltxtfiles;    
+    BAOexternalfiles-->OntoFoxoutputBAOowlfiles;
+    Loadowlfiles-->Productionserver;
+    Productionserver-->Protege;
+    Productionserver-->BioPortal;
 ```
 
 # BioAssay Ontology Files

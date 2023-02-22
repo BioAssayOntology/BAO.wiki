@@ -2,8 +2,9 @@
 ```mermaid
 graph TD;
     Content_file-->BAO_DB;
-    BAO_DB-->OntoJog_outputBAOowlfiles;
-    BAO_DB-->OntoJog_outputBAOexternaltxtfiles;
+    BAO_DB-->OntoJog;
+    OntoJog-->OntoJog_outputBAOowlfiles;
+    OntoJog-->OntoJog_outputBAOexternaltxtfiles;
     OntoJog_outputBAOowlfiles-->Loadowlfiles;    
     OntoJog_outputBAOexternaltxtfiles-->OntoFox_outputBAOowlfiles;
     OntoFox_outputBAOowlfiles-->Loadowlfiles;

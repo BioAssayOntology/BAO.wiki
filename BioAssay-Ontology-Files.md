@@ -1,6 +1,7 @@
 # BAO Maintenance High Level Diagram:
 ```mermaid
 graph TD;
+    A[Hard] -->|Text| B(Round)
     Content_file-->BAO_DB;
     BAO_DB-->OntoJog;
     OntoJog-->OntoJog_outputBAOowlfiles;

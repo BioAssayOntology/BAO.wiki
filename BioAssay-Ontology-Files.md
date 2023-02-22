@@ -1,5 +1,7 @@
 # BAO Maintenance High Level Diagram:
-flowchart LR
+```mermaid
+graph TD;
+
     A[Content_file]-->|Load| B(BAO_DB);
     B(BAO_DB)-->OntoJog;
     OntoJog-->|Generate| C(OntoJog Files);

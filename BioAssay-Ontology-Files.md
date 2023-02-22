@@ -9,7 +9,7 @@ graph TD;
     C(OntoJog Files)-->BAO_external_txtfiles;
     BAO_vocabulary_owlfiles-->Loadowlfiles;    
     BAO_external_txtfiles-->OntoFox;
-    OntoFox-->BAO_external_owlfiles;
+    OntoFox-->|Ontology depency| BAO_external_owlfiles;
     BAO_external_owlfiles-->Loadowlfiles;   
     Loadowlfiles --> |QA/QC| D{Decision}
     D-->Productionserver;

@@ -13,7 +13,7 @@ graph TD;
     BAO_external_txtfiles-->OntoFox;
     OntoFox-->|Ontology depency| BAO_external_owlfiles;
     BAO_external_owlfiles-->Loadowlfiles;   
-    Loadowlfiles --> |QA/QC| D{Decision}
+    Loadowlfiles --> D{QA/QC}
     D-->Productionserver;
     Productionserver-->Protege;
     Productionserver-->BioPortal;

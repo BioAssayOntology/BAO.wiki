@@ -1,5 +1,4 @@
 # BAO Maintenance High Level Diagram:
-
 ```mermaid
 graph TD;
     Content file-->BAO DB;

@@ -4,12 +4,14 @@ graph TD;
     A[Content_file]-->|Load| B(BAO_DB);
     B(BAO_DB)-->OntoJog;
     OntoJog-->|Generate| C(OntoJog Files);
-    C(OntoJog Files)-->OntoJog_outputBAOexternaltxtfiles;
-    OntoJog_outputBAOowlfiles-->Loadowlfiles;    
-    OntoJog_outputBAOexternaltxtfiles-->OntoFox_outputBAOowlfiles;
-    OntoFox_outputBAOowlfiles-->Loadowlfiles;
-    Loadowlfiles --> QA/QC{Decision}
-    QA/QC-->Productionserver;
+    C(OntoJog Files)-->BAO_vocabulary_owlfiles;
+    C(OntoJog Files)-->BAO_external_txtfiles;
+    BAO_vocabulary_owlfiles-->Loadowlfiles;    
+    BAO_external_txtfiles-->OntoFox;
+    OntoFox-->BAO_external_owlfiles;
+    BAO_external_owlfiles-->Loadowlfiles;   
+    Loadowlfiles --> |QA/QC| D{Decision}
+    D-->Productionserver;
     Productionserver-->Protege;
     Productionserver-->BioPortal;
 ```

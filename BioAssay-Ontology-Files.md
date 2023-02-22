@@ -4,6 +4,7 @@ graph TD;
 
     A[Content_file]-->|Load| B(BAO_DB);
     B(BAO_DB)-->OntoJog;
+    OntoJog-->new template;
     OntoJog-->|Generate| C(OntoJog Files);
     C(OntoJog Files)-->BAO_vocabulary_owlfiles;
     C(OntoJog Files)-->BAO_external_txtfiles;

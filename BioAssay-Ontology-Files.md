@@ -1,12 +1,12 @@
 # BAO Maintenance High Level Diagram:
 ```mermaid
 graph TD;
-    Contentfile-->BAODB;
-    BAODB-->OntoJogoutputBAOowlfiles;
-    BAODB-->OntoJogoutputBAOexternaltxtfiles;    
-    OntoJogoutputBAOexternaltxtfiles-->OntoFoxoutputBAOowlfiles;
-    OntoJogoutputBAOexternaltxtfiles-->Loadowlfiles;
-    OntoFoxoutputBAOowlfiles-->Loadowlfiles;
+    Content_file-->BAO_DB;
+    BAO_DB-->OntoJog_outputBAOowlfiles;
+    BAO_DB-->OntoJog_outputBAOexternaltxtfiles;
+    OntoJog_outputBAOexternaltxtfiles-->Loadowlfiles;    
+    OntoJog_outputBAOexternaltxtfiles-->OntoFox_outputBAOowlfiles;
+    OntoFox_outputBAOowlfiles-->Loadowlfiles;
     Loadowlfiles-->Productionserver;
     Productionserver-->Protege;
     Productionserver-->BioPortal;

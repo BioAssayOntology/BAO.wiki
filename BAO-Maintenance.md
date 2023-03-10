@@ -18,19 +18,19 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       J-->L[BAO v##.##.##];
 ```
 **a. Github issue request: baogit-#**<br>
-Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)
-* **b. Classify and assign baogit-#**
-Issues must be assigned and classified using the following: [https://github.com/BioAssayOntology/BAO/labels](https://github.com/BioAssayOntology/BAO/labels)
-**c. Assign baogit-# to milestone**
-* Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](https://github.com/BioAssayOntology/BAO/milestones).
-The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).
-**d. Development:  BAO release candidate**
-* BAO Tools:  go to private github repository BioAssayOntologoy/tools
-**e. Production:  BAO release version major.minor.patch**
-* BAO Tools:  go to private github repository BioAssayOntologoy/tools
-**f. Close baogit-#, milestone and tag the release**
-* Comment and close the bao github issue.
+Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)<br>
+**b. Classify and assign baogit-#**<br>
+Issues must be assigned and classified using the following: [https://github.com/BioAssayOntology/BAO/labels](https://github.com/BioAssayOntology/BAO/labels)<br>
+**c. Assign baogit-# to milestone**<br>
+Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](https://github.com/BioAssayOntology/BAO/milestones).
+The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).<br>
+**d. Development:  BAO release candidate**<br>
+BAO Tools:  go to private github repository BioAssayOntologoy/tools<br>
+**e. Production:  BAO release version major.minor.patch**<br>
+BAO Tools:  go to private github repository BioAssayOntologoy/tools<br>
+**f. Close baogit-#, milestone and tag the release**<br>
+Comment and close the bao github issue.<br>
 Close the milestone.
-Draft a tag release.
-**g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO**
-* Every evening (around 5PM) [BioPortal](https://bioportal.bioontology.org/ontologies/BAO) checks the header of [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) to start the parser.  The process can take minutes to a day.  
+Draft a tag release.<br>
+**g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO**<br>
+Every evening (around 5PM) [BioPortal](https://bioportal.bioontology.org/ontologies/BAO) checks the header of [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) to start the parser.  The process can take minutes to a day.  <br>

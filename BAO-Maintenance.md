@@ -17,10 +17,10 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       K-->C;
       J-->L[BAO v##.##.##];
 ```
-**a. Github issue request: baogit-#**
-* Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)
-**b. Classify and assign baogit-#**
-* Issues must be assigned and classified using the following: [https://github.com/BioAssayOntology/BAO/labels](https://github.com/BioAssayOntology/BAO/labels)
+* **a. Github issue request: baogit-#**
+Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)
+* **b. Classify and assign baogit-#**
+Issues must be assigned and classified using the following: [https://github.com/BioAssayOntology/BAO/labels](https://github.com/BioAssayOntology/BAO/labels)
 **c. Assign baogit-# to milestone**
 * Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](https://github.com/BioAssayOntology/BAO/milestones).
 The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).

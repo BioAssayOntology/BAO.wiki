@@ -8,7 +8,7 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       B-->C[Assign baogit-# to milestone];
       C-->D[Review BAO Dev release candidate];
       D-->E{Go or No-Go?};
-      E--yes-->F[Backup BAO (DB FS)];
+      E--yes-->F[Backup BAO DB FS];
       F-->G[Load BAO DB Prod];
       G-->H[Upload BAO FS bioassayontology.org];
       H-->I[Close baogit-#, milestone and tag the release];

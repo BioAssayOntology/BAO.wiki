@@ -5,7 +5,7 @@ The use of an Ontology to formalize and organize knowledge of interest facilitat
       A[User request: baogit-#]-->B[Identify baogit-# for the milestone];
       B-->C[Assign baogit-# to milestone and deadline];
       C-->D[Review BAO Dev release];
-      D-->E{Go/No-Go?};
+      D-->E{Go or No-Go?};
       E--yes-->F[Backup BAO DB];
       F-->G[BAO Prod];
       G-->H[Upload into http://bioassayontology.org/];

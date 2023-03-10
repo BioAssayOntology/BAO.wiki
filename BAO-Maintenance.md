@@ -4,8 +4,8 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
 
 ```mermaid
   flowchart TD;
-      A[Github issue request: baogit-#]-->B[Classify and assign baogit-#];
-      B-->C[Assign baogit-# to milestone];
+      A[a. Github issue request: baogit-#]-->B[b. Classify and assign baogit-#];
+      B-->C[c. Assign baogit-# to milestone];
       C-->D[Review BAO Dev release candidate];
       D-->E{Go or No-Go?};
       E--yes-->F[Backup BAO DB FS];
@@ -17,5 +17,5 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       K-->C;
       J-->L[BAO v##.##.##];
 ```
-
-
+# a. Github issue request: baogit-#
+Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)

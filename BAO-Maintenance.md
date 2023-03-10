@@ -2,8 +2,8 @@ The use of an Ontology to formalize and organize knowledge of interest facilitat
 
 ```mermaid
   flowchart TD;
-      A[User request change via baogit-#]-->B[Identify baogit-# for the milestone];
-      B-->C[Assign milestone];
+      A[User request: baogit-#]-->B[Identify baogit-# for the milestone];
+      B-->C[Assign baogit-# to milestone and deadline];
       C-->D[BAO Dev];
       D-->E{Is it?};
       E--yes-->F[smile];

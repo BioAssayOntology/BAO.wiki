@@ -5,4 +5,7 @@
 * [github.com/orgs/enanomapper/repositories](https://github.com/orgs/enanomapper/repositories)
 * DOI: [10.1186/s13326-015-0005-5](https://doi.org/10.1186/s13326-015-0005-5)
 
+**Project**:  Assay annotation within AstraZeneca
+* DOI: [10.1177/1087057114563493](https://doi.org/10.1177/1087057114563493)
+
 

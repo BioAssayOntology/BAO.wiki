@@ -8,4 +8,7 @@
 **Project**:  Assay annotation within AstraZeneca
 * DOI: [10.1177/1087057114563493](https://doi.org/10.1177/1087057114563493)
 
+**Project**:  Screening and analysis of a bacterial phospho-N-acetylmuramoyl-pentapeptide translocase campaign
+* DOI: [10.1089/adt.2014.595](https://doi.org/10.1089/adt.2014.595)
+
 

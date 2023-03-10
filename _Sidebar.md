@@ -4,4 +4,4 @@
 # [BAO Maintenance](https://github.com/BioAssayOntology/BAO/wiki/BAO-Maintenance)
 ## [Versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning)
 ## [Ontology Files](https://github.com/BioAssayOntology/BAO/wiki/BioAssay-Ontology-Files)
-# [Collaborators](https://github.com/BioAssayOntology/BAO/wiki/Where-is-BAO%3F)
+# [In Practice](https://github.com/BioAssayOntology/BAO/wiki/BAO-in-Practice)

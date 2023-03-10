@@ -25,12 +25,9 @@ Issues must be assigned and classified using the following: [https://github.com/
 Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](https://github.com/BioAssayOntology/BAO/milestones).
 The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).
 # d. Development:  BAO release candidate
-[needs thought to write out]
-## BAO Tools
+## BAO Tools:  go to private github repository BioAssayOntologoy/tools
 # e. Production:  BAO release version major.minor.patch
-[needs thought to write out]
-## BAO Tools
-[needs thought to write out]
+## BAO Tools:  go to private github repository BioAssayOntologoy/tools
 ## f. Close baogit-#, milestone and tag the release
 Comment and close the bao github issue.
 Close the milestone.

@@ -1,4 +1,6 @@
-The use of an Ontology to formalize and organize knowledge of interest facilitates the inter-operability across application programs across systems.  Extremely useful, as well as, complex and time consuming to maintain.  BioAssay Ontology is regularly updated with a defined maintenance process, which has dependencies on other applications.
+The use of an Ontology to formalize and organize knowledge of interest facilitates the inter-operability across application programs and systems.  Extremely useful, as well as, complex and time consuming to maintain.  
+
+BioAssay Ontology (BAO) is regularly maintained with a defined process, which has dependencies on other applications (not identified) in the following diagram:
 
 ```mermaid
   flowchart TD;

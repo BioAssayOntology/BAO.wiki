@@ -8,7 +8,7 @@ The use of an Ontology to formalize and organize knowledge of interest facilitat
       D-->E{Go or No-Go?};
       E--yes-->F[Backup BAO DB];
       F-->G[BAO Prod];
-      G-->H[Upload into http://bioassayontology.org/];
+      G-->H[Upload into bioassayontology.org];
       H-->I[Close baogit-#, milestone and tag the release];
       I-->J[Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->C;

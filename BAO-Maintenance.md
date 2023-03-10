@@ -17,7 +17,7 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       K-->C;
       J-->L[BAO v##.##.##];
 ```
-* **a. Github issue request: baogit-#**
+**a. Github issue request: baogit-#**<br>
 Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)
 * **b. Classify and assign baogit-#**
 Issues must be assigned and classified using the following: [https://github.com/BioAssayOntology/BAO/labels](https://github.com/BioAssayOntology/BAO/labels)

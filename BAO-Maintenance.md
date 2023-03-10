@@ -8,8 +8,8 @@ The use of an Ontology to formalize and organize knowledge of interest facilitat
       D-->E{Is it?};
       E--yes-->F[smile];
       E--no-->G[sad];
-      F-->G[BAO Prod];
-      E-->B;
+      F-->H[BAO Prod];
+      G-->B;
 ```
 
 

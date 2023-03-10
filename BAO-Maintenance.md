@@ -12,7 +12,8 @@ The use of an Ontology to formalize and organize knowledge of interest facilitat
       H-->I[Close baogit-#, milestone and tag the release];
       I-->J[Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->C;
-      J-->K[BAO v##.##.##];
+      C-->K[Troubleshoot];
+      J-->L[BAO v##.##.##];
 ```
 
 

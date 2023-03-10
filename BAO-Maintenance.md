@@ -6,13 +6,13 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
   flowchart TD;
       A[a. Github issue request: baogit-#]-->B[b. Classify and assign baogit-#];
       B-->C[c. Assign baogit-# to milestone];
-      C-->D[Review BAO Dev release candidate];
-      D-->E{Go or No-Go?};
+      C-->D[d. BAO Dev release candidate];
+      D-->E{e. Go or No-Go?};
       E--yes-->F[Backup BAO DB FS];
       F-->G[Load BAO DB Prod];
       G-->H[Load BAO FS bioassayontology.org];
-      H-->I[Close baogit-#, milestone and tag the release];
-      I-->J[Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
+      H-->I[f. Close baogit-#, milestone and tag the release];
+      I-->J[g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->K[Troubleshoot];
       K-->C;
       J-->L[BAO v##.##.##];
@@ -26,4 +26,14 @@ Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](h
 The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).
 # d. Development:  BAO release candidate
 [needs thought to write out]
+## BAO Tools
 # e. Production:  BAO release version major.minor.patch
+[needs thought to write out]
+## BAO Tools
+[needs thought to write out]
+## f. Close baogit-#, milestone and tag the release
+Comment and close the bao github issue.
+Close the milestone.
+Draft a tag release.
+## g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO
+Every evening (around 5PM) [BioPortal](https://bioportal.bioontology.org/ontologies/BAO) checks the header of [bao_complete.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete.owl) to start the parser.  The process can take minutes to a day.  

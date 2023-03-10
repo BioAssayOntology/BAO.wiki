@@ -11,4 +11,8 @@
 **Project**:  Screening and analysis of a bacterial phospho-N-acetylmuramoyl-pentapeptide translocase campaign
 * DOI: [10.1089/adt.2014.595](https://doi.org/10.1089/adt.2014.595)
 
+**Project**:  Hybrid bioassay annotation
+* DOI: [10.7717/peerj.524](https://doi.org/10.7717/peerj.524)
 
+**Project**:  BAO modularization, integration and applications
+* DOI: [10.1186/2041-1480-5-s1-s5](https://doi.org/10.1186/2041-1480-5-s1-s5)

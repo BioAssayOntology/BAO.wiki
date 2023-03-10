@@ -14,7 +14,7 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       H-->I[Close baogit-#, milestone and tag the release];
       I-->J[Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->K[Troubleshoot];
-      K-->C[Assign baogit-# to milestone and deadline];
+      K-->C;
       J-->L[BAO v##.##.##];
 ```
 

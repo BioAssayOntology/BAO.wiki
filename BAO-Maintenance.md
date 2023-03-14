@@ -16,7 +16,7 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       J-->K[g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->L[Troubleshoot];
       L-->C;
-      M-->N[BAO v##.##.##];
+      K-->M[BAO v##.##.##];
 ```
 **a. Github issue request: baogit-#**<br>
 Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)<br>

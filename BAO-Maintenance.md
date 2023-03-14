@@ -9,13 +9,14 @@ BioAssay Ontology (BAO) is regularly maintained with a defined process, which ha
       C-->D[d. BAO Dev release candidate];
       D-->E{e. Go or No-Go?};
       E--yes-->F[Backup BAO DB FS];
-      F-->G[Load BAO DB Prod];
-      G-->H[Load BAO FS bioassayontology.org];
-      H-->I[f. Close baogit-#, milestone and tag the release];
-      I-->J[g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
+      G-->H[d. BAO Dev release candidate];
+      H-->I[Load BAO DB Prod];
+      I-->J[Load BAO FS bioassayontology.org];
+      I-->K[f. Close baogit-#, milestone and tag the release];
+      K-->L[g. Wait 24 hours for https://bioportal.bioontology.org/ontologies/BAO];
       E--no-->K[Troubleshoot];
       K-->C;
-      J-->L[BAO v##.##.##];
+      L-->M[BAO v##.##.##];
 ```
 **a. Github issue request: baogit-#**<br>
 Ontology request must be in [https://github.com/BioAssayOntology/BAO/issues](https://github.com/BioAssayOntology/BAO/issues)<br>

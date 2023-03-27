@@ -27,7 +27,7 @@ Issues must be assigned a [https://github.com/BioAssayOntology/BAO/milestones](h
 The milestone determines the freezing of the content and due date for the release.  The BAO version release is based on [semantic versioning](https://github.com/BioAssayOntology/BAO/wiki/Versioning).<br>
 **d. Development:  BAO release candidate**<br>
 Read private github repository BioAssayOntologoy/tools<br>
-[content Pass/Fail](https://github.com/BioAssayOntology/BAO/wiki/Content-Pass-Fail)
+If the [content Pass/Fail](https://github.com/BioAssayOntology/BAO/wiki/Content-Pass-Fail) see comments on the issue.<br>
 **e. Production:  BAO release version major.minor.patch**<br>
 Read private github repository BioAssayOntologoy/tools<br>
 **f. Close baogit-#, milestone and tag the release**<br>

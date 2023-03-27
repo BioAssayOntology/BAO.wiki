@@ -1,0 +1,1 @@
+User can request content maintenance, which is curated by BAO content curators.  In the case of disagreement between the user request and the BAO content curator, the disagreement will be disclosed on the comment to the issue.

@@ -1,5 +1,5 @@
 
-**[Pistoia Alliance’s [Semantic Enrichment of ELN Data](https://www.pistoiaalliance.org/projects/current-projects/semantic-enrichment-of-eln-data/) (SEED)](https://www.pistoiaalliance.org/seed/pistoia-alliances-seed-project-takes-root-seeks-funds-in-phase-3/)
+**[Pistoia Alliance’s Semantic Enrichment of ELN Data SEED](https://www.pistoiaalliance.org/seed/pistoia-alliances-seed-project-takes-root-seeks-funds-in-phase-3/)
 
 **Project**:  [Small Molecule Antiviral Compound Collection (SMACC)](https://smacc.mml.unc.edu)
 * DOI: [10.1101/2022.07.09.499397](https://doi.org/10.1101/2022.07.09.499397)  

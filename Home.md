@@ -1,4 +1,8 @@
-The BioAssay Ontology (BAO) has been developed to formally describe biological screening assays and their results including high-throughput screening (HTS) data; specifically in the domain of small molecule drug and probe development. BAO enables categorization of assays and results by based on several concepts that are important to interpret and analyze screening data with the goal to infer the mechanism of action of small molecules based on the known aggregate screening results from many assays.
+The BioAssay Ontology (BAO) is a standardized vocabulary for describing bioassays and high-throughput screening (HTS) experiments, developed by the National Center for Biomedical Ontology. BAO provides a framework for representing the essential information about the design, execution, and results of an assay, including the target of the assay, the biological system being studied, the experimental conditions, and the measured outcomes.
+
+The goal of BAO is to facilitate data integration and interoperability between different bioassay databases and analysis tools. By providing a common language for describing assays and their results, BAO enables researchers to more easily compare and combine data from different sources, and to apply computational methods for analyzing large-scale datasets.
+
+BAO is built on top of other existing ontologies, such as the Basic Formal Ontology (BFO) and the Ontology for Biomedical Investigations (OBI), and is compatible with other related ontologies, such as the Chemical Entities of Biological Interest (ChEBI) and the Gene Ontology (GO).
 
 [https://rdcu.be/c5xRU](https://rdcu.be/c5xRU) 
 

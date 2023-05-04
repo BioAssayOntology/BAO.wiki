@@ -16,7 +16,7 @@
 **Project**:  Hybrid bioassay annotation
 * DOI: [10.7717/peerj.524](https://doi.org/10.7717/peerj.524)
 
-**Project**:  BAO modularization, integration and applications
+**Project**:  Evolving BioAssay Ontology (BAO): modularization, integration and applications
 * DOI: [10.1186/2041-1480-5-s1-s5](https://doi.org/10.1186/2041-1480-5-s1-s5)
 
 **Project**:  Drug Target Ontology (DTO)

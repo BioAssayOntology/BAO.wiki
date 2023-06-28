@@ -5,7 +5,7 @@
 - [ ] If the change is on an external file run OntoFox (CLO, NCIT..)
 - [ ] Transfer the files for QA/QC
 - [ ] QA/QC changes on dev files
-- [ ] OK to GO 
+- [ ] **OK to GO **  all github issues freeze
 - [ ] Run script from dev changes on prod
 - [ ] Run OntoJog  (./generateOntoJogFiles.sh) on prod
 - [ ] Rename the folder and log file using format BAOv[#]dot[#]dot[#]

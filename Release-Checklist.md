@@ -8,6 +8,13 @@
 - [ ] OK to GO 
 - [ ] Run script from dev changes on prod
 - [ ] Run OntoJog  (./generateOntoJogFiles.sh) on prod
+- [ ] Rename the folder and log file using format BAOv[#]dot[#]dot[#]
 - [ ] If the change is on an external file run OntoFox (CLO, NCIT..)
 - [ ] Transfer the files for QA/QC
 - [ ] QA/QC changes on prod files
+- [ ] bao_complete.owl triggers the update in BioPortal, file must reflect the version/date change
+- [ ] OK to GO 
+- [ ] backup bao@bioassayontology.org into local
+- [ ] ftp file(s) into bao@bioassayontology.org
+- [ ] 
+

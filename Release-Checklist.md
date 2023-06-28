@@ -1,13 +1,13 @@
 - [ ] List github issue(s) into milestone
 - [ ] Sync prod w/dev
 - [ ] Script dev changes
-- [ ] Run OntoJog on dev
+- [ ] Run OntoJog (./generateOntoJogFiles.sh) on dev
 - [ ] If the change is on an external file run OntoFox (CLO, NCIT..)
 - [ ] Transfer the files for QA/QC
 - [ ] QA/QC changes on dev files
 - [ ] OK to GO 
 - [ ] Run script from dev changes on prod
-- [ ] Run OntoJog on prod
+- [ ] Run OntoJog  (./generateOntoJogFiles.sh) on prod
 - [ ] If the change is on an external file run OntoFox (CLO, NCIT..)
 - [ ] Transfer the files for QA/QC
 - [ ] QA/QC changes on prod files

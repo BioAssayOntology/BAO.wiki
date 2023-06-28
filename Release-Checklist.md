@@ -22,6 +22,7 @@
 - [ ] Commit production files into github with annotations
 - [ ] Close milestone
 - [ ] Release notes (word and pdf)
+- [ ] UPDATE public.bao_qaqc SET status = 'BAO vv[#]dot[#]dot[#]' WHERE status = 'db'
 - [ ] Backup files for BAO DB 
 - [ ] tar cfvz BAOdbv[#]dot[#]dot[#].tar.gz [backup]
 - [ ] Commit backup files into github with annotations

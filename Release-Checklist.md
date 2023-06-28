@@ -19,8 +19,14 @@
 - [ ] ftp new file(s) into bao@bioassayontology.org
 - [ ] QA/QC 
 - [ ] Close github issue(s) from the milestone
-- [ ] Load production files into github with annotations
+- [ ] Commit production files into github with annotations
 - [ ] Close milestone
 - [ ] Release notes (word and pdf)
 - [ ] Backup files for BAO DB 
+- [ ] tar cfvz BAOdbv[#]dot[#]dot[#].tar.gz [backup]
+- [ ] Commit backup files into github with annotations
+- [ ] Generate [bao_complete_merged.owl](https://github.com/BioAssayOntology/BAO/blob/master/bao_complete_merged.owl)
+- [ ] Commit bao_complete_merged.owl into github with annotations
+- [ ] Draft new release
+- [ ] Publish release
 

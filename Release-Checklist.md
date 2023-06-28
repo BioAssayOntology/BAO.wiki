@@ -15,6 +15,12 @@
 - [ ] bao_complete.owl triggers the update in BioPortal, file must reflect the version/date change
 - [ ] OK to GO 
 - [ ] backup bao@bioassayontology.org into local
-- [ ] ftp file(s) into bao@bioassayontology.org
-- [ ] 
+- [ ] rename file(s) to change in prod
+- [ ] ftp new file(s) into bao@bioassayontology.org
+- [ ] QA/QC 
+- [ ] Close github issue(s) from the milestone
+- [ ] Load production files into github with annotations
+- [ ] Close milestone
+- [ ] Release notes (word and pdf)
+- [ ] Backup files for BAO DB 
 

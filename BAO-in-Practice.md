@@ -6,7 +6,7 @@
 **Project**:  [eNanoMapper](https://cordis.europa.eu/project/id/604134)
 * [github.com/orgs/enanomapper/repositories](https://github.com/orgs/enanomapper/repositories)
 * DOI: [10.1186/s13326-015-0005-5](https://doi.org/10.1186/s13326-015-0005-5)
-* [[NanoCommons](https://www.nanocommons.eu/) [project eNanoMapper ontology](http://www.enanomapper.net/ontology_
+* [NanoCommons](https://www.nanocommons.eu/) [project eNanoMapper ontology](http://www.enanomapper.net/ontology)
 
 **Project**:  Assay annotation within AstraZeneca
 * DOI: [10.1177/1087057114563493](https://doi.org/10.1177/1087057114563493)

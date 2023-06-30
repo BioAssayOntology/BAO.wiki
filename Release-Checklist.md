@@ -6,7 +6,7 @@
 - [ ] Transfer the files for QA/QC
 - [ ] QA/QC changes on dev files
 - [ ] **OK to GO **  all github issues freeze
-- [ ] Sync prod w/dev
+- [ ] Sync prod w/dev (in case we need to backout)
 - [ ] Run script from dev changes on prod
 - [ ] Run OntoJog  (./generateOntoJogFiles.sh) on prod
 - [ ] Rename the folder and log file using format BAOv[#]dot[#]dot[#]

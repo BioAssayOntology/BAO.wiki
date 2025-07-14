@@ -21,9 +21,34 @@ parent_BAO_label | Location BAO_ID where the new term belongs under the parent (
 
 ## Term renaming: Existing terms can be renamed to improve clarity, precision, or adherence to ontological definition.
 
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+previous_BAO_label | Previous brief human readable term.
+new_BAO_label | Proposed brief human readable term.
+justification | Justification for term rename.
+
+
+
 ## Synonyms: Synonyms were added to existing terms to facilitate broader accessibility and improve searchability, incorporating common alternative names or abbreviations.
 
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+BAO_label | Existing key BAO brief human readable term.
+BAO_alternative_label | Alternative BAO brief human readable term.
+
+
 ## Term definition: BAO term definition was meticulously researched and updated to ensure accuracy, unambiguity and interpretation.
+
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+BAO_label | Existing key BAO brief human readable term.
+BAO_definition | Definition of the term
+BAO_definition_source | Source of the definition
+
+
 
 ## Annotations: Relevant annotations, such as cross-references to external ontologies or explanatory notes, were added to enrich term descriptions.
 

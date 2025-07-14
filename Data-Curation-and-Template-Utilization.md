@@ -5,6 +5,18 @@ The specific fields and structure of the templates were designed to capture crit
 
 ## Term addition: New terms in BAO.
 
+Header | Description
+-- | --
+system generates BAO_ID | -
+system find BAO_module | -
+BAO_label | Brief term name
+BAO_definition | Definition of the term
+BAO_definition_source | Source of the definition
+parent_BAO_ID | Location term where the new term belongs under the parent (BAO_ID)
+parent_BAO_label | Location BAO_ID where the new term belongs under the parent (BAO_ID)
+
+
+
 ## Term renaming: Existing terms can be renamed to improve clarity, precision, or adherence to ontological definition.
 
 ## Synonyms: Synonyms were added to existing terms to facilitate broader accessibility and improve searchability, incorporating common alternative names or abbreviations.

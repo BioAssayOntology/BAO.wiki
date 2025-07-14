@@ -3,6 +3,8 @@ Bioassay Ontology is systematically curated using predefined templates.
 These templates served to standardize the information collected and ensure consistency across diverse content sources. 
 The specific fields and structure of the templates were designed to capture critical details relevant to bioassays, including but not limited to, assay design, experimental conditions, and outcome measurements.
 
+The curation template, available as a spreadsheet, can be found at this [[link](https://github.com/BioAssayOntology/BAO/blob/master/BAOdev/curation_template/BAO%20curation%20template.xlsx)].
+
 ## Term addition: New terms in BAO.
 
 Header | Description

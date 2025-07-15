@@ -52,6 +52,29 @@ BAO_definition_source | Source of the definition
 
 ## Annotations: Relevant annotations, such as cross-references to external ontologies or explanatory notes, were added to enrich term descriptions.
 
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+BAO_label | Existing key BAO brief human readable term.
+BAO_property_label | See below table
+BAO_property_type | See below table
+BAO_value | See below table
+
+BAO_property_label | BAO_property_type | Comment
+-- | -- | --
+hasXref | annotation_property | URL
+rdfs:label | annotation_property | label
+obo:deprecated | annotation_property | deprecation
+subClassOf | rdf_property | subclass
+rdfs:comment | annotation_property | comments (messy)
+obo:IAO_0000118 | annotation_property | alternative term
+obo:IAO_0000119 | annotation_property | definition source
+obo:IAO_0000116 | annotation_property | editor note
+submitted_by | annotation_property | submitted_by
+obo:IAO_0000115 | annotation_property | textual definition
+
+
+
 ## Term movement: Terms were re-parented within the BAO hierarchy to reflect more accurate conceptual relationships.
 
 ## Term Deprecation: Terms no longer deemed relevant or appropriate were deprecated, with clear indications for their replacement or obsolescence.

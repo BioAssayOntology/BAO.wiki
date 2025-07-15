@@ -77,4 +77,15 @@ obo:IAO_0000115 | annotation_property | textual definition
 
 ## Term movement: Terms were re-parented within the BAO hierarchy to reflect more accurate conceptual relationships.
 
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+BAO_label | Existing key BAO brief human readable term.
+current_parent_BAO_ID | Current subclass of BAO_ID
+current_parent_BAO_label | Current subclass of BAO_label
+proposed_parent_BAO_ID | Proposed subclass of BAO_ID
+proposed_parent_BAO_label | Proposed subclass of BAO_label
+
+
+
 ## Term Deprecation: Terms no longer deemed relevant or appropriate were deprecated, with clear indications for their replacement or obsolescence.

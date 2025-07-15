@@ -89,3 +89,10 @@ proposed_parent_BAO_label | Proposed subclass of BAO_label
 
 
 ## Term Deprecation: Terms no longer deemed relevant or appropriate were deprecated, with clear indications for their replacement or obsolescence.
+
+Header | Description
+-- | --
+BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be valid.
+BAO_label | Existing key BAO brief human readable term.
+justification to deprecate BAO ID or remove external ID | Comment
+

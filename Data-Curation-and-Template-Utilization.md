@@ -38,6 +38,8 @@ BAO_ID | BAO_ID cannot be deleted, to maintain the referential integrity to be v
 BAO_label | Existing key BAO brief human readable term.
 BAO_alternative_label | Alternative BAO brief human readable term.
 
+The label of an ontology term is meant to be a clear, human-readable name for the concept, typically using the full, descriptive name. This makes the ontology more understandable to people who are not familiar with the acronyms.
+The alternative terms field would be the correct place for the acronym and any other synonyms. This allows the term to be found by either its full name or its acronym, providing flexibility without sacrificing clarity in the main label.
 
 ## Term definition: BAO term definition was meticulously researched and updated to ensure accuracy, unambiguity and interpretation.
 

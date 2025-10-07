@@ -1,3 +1,5 @@
+
+```mermaid
 stateDiagram-v2 
 bao_complete.owl bao_complete.owl --> bao_core.owl 
 bao_complete.owl --> bao_external.owl 

@@ -108,6 +108,17 @@ graph TD;
 |---| --- |
 | [BAO_CHEBI_import](https://github.com/BioAssayOntology/BAO/blob/master/external/BAO_CHEBI_import.owl) | size 2.4MB, last modify 12/16/2020, template:  [external_CHEBI.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CHEBI.owl)|
 | BAO_CLO_import | size 148.2KB, last modify 12/16/2020 From OntoJog the output is uploaded into OntoFox to convert into owl. template:  [external_CLO.owl](https://github.com/BioAssayOntology/tools/blob/main/OntoJOG/templates/external_CLO.owl)|
+
+## BAO_CHEBI_import
+
+stateDiagram-v2
+bao_complete.owl
+bao_complete.owl --> bao_core.owl
+bao_complete.owl --> bao_external.owl
+bao_core.owl --> bao_module_vocabularies.owl
+bao_module_vocabularies.owl --> bao_vocabulary_materialentity.owl [molecular entity (BAO_0003043)]
+bao_external.owl --> BAO_CHEBI_import.owl [molecular entity (CHEBI_23367)]
+
 ## BAO_DOID_import
 ## BAO_EFO_import
 ## BAO_GO_import

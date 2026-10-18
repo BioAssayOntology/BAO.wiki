@@ -34,6 +34,11 @@ It is our intention that the BAO Ontology Development Wiki be used in conjunctio
 # 1 Physical foundational organization (modularization) of BAO files.
 [BioAssay Ontology Files](https://github.com/BioAssayOntology/BAO/wiki/BioAssay-Ontology-Files)
 
+**bao_complete.owl** is the assembly layer of a three-part modular ontology. It imports **bao_core.owl** (which holds all human-readable labels, definitions, synonyms, and the internal class hierarchy) and bao_external.owl, then adds the semantic glue: OWL restriction axioms that formally bind BAO assay classes to terms from external biomedical ontologies.
+
+**Semantic axes**
+Each BAO assay class is characterized along multiple axes via OWL someValuesFrom and allValuesFrom restrictions.
+
 # 2 Curation and Version Release Process
 
 ## 2.1. [Data Curation and Template Utilization](https://github.com/BioAssayOntology/BAO/wiki/Data-Curation-and-Template-Utilization)
